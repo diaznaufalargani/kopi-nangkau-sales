@@ -2,7 +2,7 @@
 
 **Prices rose. Revenue grew 1.4% from 2021 to 2023 while units sold fell 2.6%.** The higher revenue hid a drop in demand.
 
-[Interactive case study (Indonesian)](https://prixanss.github.io/#karya-nangkau) · [Slide deck (PDF)](https://prixanss.github.io/berkas/nangkau.pdf)
+[Interactive case study (Indonesian)](https://diaznaufalargani.github.io/#karya-nangkau) · [Slide deck (PDF)](https://diaznaufalargani.github.io/berkas/nangkau.pdf)
 
 ![Change from 2021 to 2023: units −2.6%, revenue per unit +4.1%, total revenue +1.4%](images/growth.png)
 
